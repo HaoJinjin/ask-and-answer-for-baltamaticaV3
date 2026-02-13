@@ -3,13 +3,35 @@
 </a>
 
 
+
 # 启动前端
 cd ./ui
+这里需要先打包一下
+## install和build为前置工作，完成后后续无需重复(必须先install，再build)
+pnpm install
+pnpm build
+
 pnpm start
 
+# 配置数据库&yaml配置
+1、在answer-data\conf\config.yaml里面配置你的数据库名称和密码
+2、添加数据库文件，使用navicat
+
+# 在ui\src\plugins种添加文件index.ts,因为其他项目需要它（添加后记得重启一下前端）
+添加内容：export default null;
+
+
+
 # 启动后端
+
+## 报错提醒：
+(base) C:\Users\22390\Desktop\whq_projects\ask-and-answer-for-baltamaticaV3\ui>go run cmd/answer/main.go run -C ./answer-data
+GetFileAttributesEx cmd/answer/main.go: The system cannot find the path specified.
+原因是路径不对，你可以发现你的文件夹路径末尾是ui,在ui文件夹种没有我需要的answer-data，必须返回到根路径
+
+
 go mod download
-go run cmd/answer/main.go init -C ./answer-data
+go run cmd/answer/main.go init -C ./answer-data （这个我帮你配好了，不需要走）
 go run cmd/answer/main.go run -C ./answer-data
 
 # Apache Answer - Build Q&A platform

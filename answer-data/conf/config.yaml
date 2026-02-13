@@ -5,6 +5,7 @@ server:
 data:
   database:
     driver: mysql
+    # 这里的hjj需要换成你的密码，咱们的用户名都是root不需要修改
     connection: root:hjj@tcp(localhost:3306)/answer
   cache:
     file_path: answer-data\cache\cache.db
