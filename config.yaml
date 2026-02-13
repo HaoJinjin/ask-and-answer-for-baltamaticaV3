@@ -1,0 +1,7 @@
+﻿data:
+  database:
+    driver: "sqlite3"
+    connection: "data.db"
+server:
+  http:
+    addr: "0.0.0.0:9080"

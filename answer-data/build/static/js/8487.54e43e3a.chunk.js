@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkanswer_static=globalThis.webpackChunkanswer_static||[]).push([[8487],{98487(s,a,t){t.r(a),t.d(a,{default:()=>h});var e=t(89725),c=t(23446);const h=()=>(0,c.jsx)(e.IO,{httpCode:"403"})}}]);
+//# sourceMappingURL=8487.54e43e3a.chunk.js.map

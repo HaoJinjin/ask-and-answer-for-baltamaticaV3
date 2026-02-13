@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkanswer_static=globalThis.webpackChunkanswer_static||[]).push([[4650],{14650(e,n,s){s.r(n),s.d(n,{checkLoginResult:()=>t,getLoginConf:()=>c});var a=s(35722);const c=()=>a.A.get("/answer/api/v1/wecom/login/url"),t=e=>{const n=`/answer/api/v1/wecom/login/check?key=${e}`;return a.A.get(n)}}}]);
+//# sourceMappingURL=4650.90b5b923.chunk.js.map

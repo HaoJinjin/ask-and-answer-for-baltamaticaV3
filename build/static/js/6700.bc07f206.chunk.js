@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkanswer_static=globalThis.webpackChunkanswer_static||[]).push([[6700],{56700(t,s,e){e.r(s),e.d(s,{default:()=>c});var r=e(9840),a=e(89725),o=e(23446);const c=()=>{const[t]=(0,r.ok)(),s=t.get("msg")||"",e=t.get("title")||"";return(0,o.jsx)(a.IO,{httpCode:"50X",title:e,errMsg:s,showErrorCode:!s})}}}]);
+//# sourceMappingURL=6700.bc07f206.chunk.js.map

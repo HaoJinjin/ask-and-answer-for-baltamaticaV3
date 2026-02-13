@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkanswer_static=globalThis.webpackChunkanswer_static||[]).push([[7762],{67762(a,s,e){e.r(s),e.d(s,{default:()=>n});var l=e(7539),r=e(91733),c=e(89725),i=e(23446);const n=({data:a,visible:s,username:e})=>s?(0,i.jsx)(r.A,{children:a.map(a=>(0,i.jsx)(l.A,{sm:6,md:4,lg:3,className:"mb-4",children:(0,i.jsx)(c.Sf,{data:a,urlSearchParams:`username=${e}`,badgePillType:"count"})},a.id))}):null}}]);
+//# sourceMappingURL=7762.df3af2cc.chunk.js.map

@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkanswer_static=globalThis.webpackChunkanswer_static||[]).push([[7867],{17867(t,e,a){a.r(e),a.d(e,{default:()=>h});var s=a(76998),n=a(38025),c=a(9840),l=a(17295),o=a(49811);const i=()=>{const{t:t}=(0,n.B)("translation",{keyPrefix:"page_title"}),[e]=(0,c.ok)(),a=(0,c.Zp)();return(0,s.useEffect)(()=>{const t=e.get("access_token");o.ah.handleLoginWithToken(t,a)},[]),(0,l.M4)({title:t("oauth_callback")}),null},h=(0,s.memo)(i)}}]);
+//# sourceMappingURL=7867.5c275d8e.chunk.js.map
